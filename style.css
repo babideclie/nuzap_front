@@ -1162,3 +1162,29 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* Botões mobile dentro do menu */
+.mobile-nav-buttons {
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+    padding-top: 1.5rem;
+    margin-top: 1.5rem;
+    border-top: 1px solid rgba(0, 191, 99, 0.2);
+}
+
+.mobile-nav-buttons .btn {
+    width: 100%;
+    text-align: center;
+}
+
+/* Responsivo */
+@media (max-width: 968px) {
+    .nav-links.active .mobile-nav-buttons {
+        display: flex;
+    }
+}
+
+.btn:hover {
+    color: var(--white) !important;
+}
